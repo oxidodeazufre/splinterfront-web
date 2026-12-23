@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "id": "spain",
+  "name": "España (Municipios)",
+  "territoryCount": 8131,
+  "fingerprint": "0f5f2673f2ebaba3",
+  "worldBounds": [
+    0,
+    0,
+    1104,
+    994
+  ],
+  "insetBoxes": [
+    {
+      "id": "canary-islands",
+      "label": "Canarias",
+      "bounds": [
+        24,
+        810.7,
+        344.47,
+        961.37
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "name": "Castilla y León",
+      "level": "region",
+      "position": [
+        403.44,
+        227.98
+      ],
+      "areaWeight": 94081
+    },
+    {
+      "name": "Andalucía",
+      "level": "region",
+      "position": [
+        418.71,
+        638.63
+      ],
+      "areaWeight": 87560
+    },
+    {
+      "name": "Castilla-La Mancha",
+      "level": "region",
+      "position": [
+        534.03,
+        435.91
+      ],
+      "areaWeight": 79378
+    },
+    {
+      "name": "Aragón",
+      "level": "region",
+      "position": [
+        705.42,
+        249.79
+      ],
+      "areaWeight": 48075
+    },
+    {
+      "name": "Extremadura",
+      "level": "region",
+      "position": [
+        303.05,
+        473.27
+      ],
+      "areaWeight": 41598
+    },
+    {
+      "name": "Cataluña",
+      "level": "region",
+      "position": [
+        866.49,
+        223.31
+      ],
+      "areaWeight": 32070
+    },
+    {
+      "name": "Galicia",
+      "level": "region",
+      "position": [
+        174.06,
+        131.49
+      ],
+      "areaWeight": 29537
+    },
+    {
+      "name": "Comunitat Valenciana",
+      "level": "region",
+      "position": [
+        713.65,
+        454.1
+      ],
+      "areaWeight": 23447
+    },
+    {
+      "name": "Badajoz",
+      "level": "province",
+      "position": [
+        303.7,
+        519.2
+      ],
+      "areaWeight": 21753
+    },
+    {
+      "name": "Cáceres",
+      "level": "province",
+      "position": [
+        302.34,
+        422.92
+      ],
+      "areaWeight": 19845
+    },
+    {
+      "name": "Ciudad Real",
+      "level": "province",
+      "position": [
+        473.73,
+        498.26
+      ],
+      "areaWeight": 19795
+    },
+    {
+      "name": "Zaragoza",
+      "level": "province",
+      "position": [
+        675.68,
+        238.87
+      ],
+      "areaWeight": 17683
+    },
+    {
+      "name": "Cuenca",
+      "level": "province",
+      "position": [
+        593.45,
+        404.38
+      ],
+      "areaWeight": 17121
+    },
+    {
+      "name": "Huesca",
+      "level": "province",
+      "position": [
+        749.21,
+        184.45
+      ],
+      "areaWeight": 15613
+    },
+    {
+      "name": "León",
+      "level": "province",
+      "position": [
+        325.94,
+        144.37
+      ],
+      "areaWeight": 15553
+    },
+    {
+      "name": "Toledo",
+      "level": "province",
+      "position": [
+        450.26,
+        415.03
+      ],
+      "areaWeight": 15353
+    },
+    {
+      "name": "Albacete",
+      "level": "province",
+      "position": [
+        609.16,
+        507.8
+      ],
+      "areaWeight": 14911
+    },
+    {
+      "name": "Teruel",
+      "level": "province",
+      "position": [
+        694.74,
+        331.9
+      ],
+      "areaWeight": 14779
+    },
+    {
+      "name": "Burgos",
+      "level": "province",
+      "position": [
+        491.31,
+        168.57
+      ],
+      "areaWeight": 14266
+    },
+    {
+      "name": "Sevilla",
+      "level": "province",
+      "position": [
+        337.83,
+        641.22
+      ],
+      "areaWeight": 14030
+    },
+    {
+      "name": "Córdoba",
+      "level": "province",
+      "position": [
+        401.77,
+        587.71
+      ],
+      "areaWeight": 13763
+    },
+    {
+      "name": "Jaén",
+      "level": "province",
+      "position": [
+        501.89,
+        585.34
+      ],
+      "areaWeight": 13494
+    },
+    {
+      "name": "Granada",
+      "level": "province",
+      "position": [
+        514.53,
+        652.85
+      ],
+      "areaWeight": 12640
+    },
+    {
+      "name": "Salamanca",
+      "level": "province",
+      "position": [
+        309.39,
+        318.15
+      ],
+      "areaWeight": 12333
+    },
+    {
+      "name": "Guadalajara",
+      "level": "province",
+      "position": [
+        562.09,
+        317.37
+      ],
+      "areaWeight": 12198
+    },
+    {
+      "name": "Lleida",
+      "level": "province",
+      "position": [
+        831.28,
+        199.7
+      ],
+      "areaWeight": 12150
+    },
+    {
+      "name": "Región de Murcia",
+      "level": "region",
+      "position": [
+        645.47,
+        586.65
+      ],
+      "areaWeight": 11309
+    },
+    {
+      "name": "Murcia",
+      "level": "province",
+      "position": [
+        645.47,
+        586.65
+      ],
+      "areaWeight": 11309
+    },
+    {
+      "name": "València/Valencia",
+      "level": "province",
+      "position": [
+        695.74,
+        455.63
+      ],
+      "areaWeight": 10804
+    },
+    {
+      "name": "Principado de Asturias",
+      "level": "region",
+      "position": [
+        313.93,
+        79.55
+      ],
+      "areaWeight": 10751
+    },
+    {
+      "name": "Asturias",
+      "level": "province",
+      "position": [
+        313.93,
+        79.55
+      ],
+      "areaWeight": 10751
+    },
+    {
+      "name": "Zamora",
+      "level": "province",
+      "position": [
+        315.7,
+        229.89
+      ],
+      "areaWeight": 10546
+    },
+    {
+      "name": "Soria",
+      "level": "province",
+      "position": [
+        564.08,
+        239.89
+      ],
+      "areaWeight": 10293
+    },
+    {
+      "name": "Huelva",
+      "level": "province",
+      "position": [
+        253.32,
+        627.37
+      ],
+      "areaWeight": 10121
+    },
+    {
+      "name": "Comunidad Foral de Navarra",
+      "level": "region",
+      "position": [
+        633.03,
+        137.88
+      ],
+      "areaWeight": 9954
+    },
+    {
+      "name": "Navarra",
+      "level": "province",
+      "position": [
+        633.03,
+        137.88
+      ],
+      "areaWeight": 9954
+    },
+    {
+      "name": "Lugo",
+      "level": "province",
+      "position": [
+        208.13,
+        106.9
+      ],
+      "areaWeight": 9841
+    },
+    {
+      "name": "Almería",
+      "level": "province",
+      "position": [
+        582.37,
+        663.89
+      ],
+      "areaWeight": 8770
+    },
+    {
+      "name": "Valladolid",
+      "level": "province",
+      "position": [
+        398.91,
+        238.84
+      ],
+      "areaWeight": 8099
+    },
+    {
+      "name": "Ávila",
+      "level": "province",
+      "position": [
+        391.51,
+        340.64
+      ],
+      "areaWeight": 8039
+    },
+    {
+      "name": "Palencia",
+      "level": "province",
+      "position": [
+        421.66,
+        168.13
+      ],
+      "areaWeight": 8039
+    },
+    {
+      "name": "Comunidad de Madrid",
+      "level": "region",
+      "position": [
+        481.74,
+        347.89
+      ],
+      "areaWeight": 8021
+    },
+    {
+      "name": "Madrid",
+      "level": "province",
+      "position": [
+        481.74,
+        347.89
+      ],
+      "areaWeight": 8021
+    },
+    {
+      "name": "A Coruña",
+      "level": "province",
+      "position": [
+        133.36,
+        95.88
+      ],
+      "areaWeight": 7947
+    },
+    {
+      "name": "Barcelona",
+      "level": "province",
+      "position": [
+        900.03,
+        229.56
+      ],
+      "areaWeight": 7724
+    },
+    {
+      "name": "Canarias",
+      "level": "region",
+      "position": [
+        189.08,
+        899.08
+      ],
+      "areaWeight": 7455
+    },
+    {
+      "name": "Cádiz",
+      "level": "province",
+      "position": [
+        331.79,
+        725.38
+      ],
+      "areaWeight": 7437
+    },
+    {
+      "name": "Málaga",
+      "level": "province",
+      "position": [
+        407.68,
+        700.43
+      ],
+      "areaWeight": 7305
+    },
+    {
+      "name": "Ourense",
+      "level": "province",
+      "position": [
+        197.39,
+        184.87
+      ],
+      "areaWeight": 7264
+    },
+    {
+      "name": "País Vasco",
+      "level": "region",
+      "position": [
+        562.54,
+        103.64
+      ],
+      "areaWeight": 7223
+    },
+    {
+      "name": "Segovia",
+      "level": "province",
+      "position": [
+        456.94,
+        283.09
+      ],
+      "areaWeight": 6914
+    },
+    {
+      "name": "Castelló/Castellón",
+      "level": "province",
+      "position": [
+        743.65,
+        372.19
+      ],
+      "areaWeight": 6626
+    },
+    {
+      "name": "Tarragona",
+      "level": "province",
+      "position": [
+        814.46,
+        291.08
+      ],
+      "areaWeight": 6298
+    },
+    {
+      "name": "Alacant/Alicante",
+      "level": "province",
+      "position": [
+        712.78,
+        541.57
+      ],
+      "areaWeight": 6017
+    },
+    {
+      "name": "Girona",
+      "level": "province",
+      "position": [
+        950.63,
+        191.42
+      ],
+      "areaWeight": 5899
+    },
+    {
+      "name": "Cantabria",
+      "level": "region",
+      "position": [
+        458.8,
+        88.95
+      ],
+      "areaWeight": 5320
+    },
+    {
+      "name": "Cantabria",
+      "level": "province",
+      "position": [
+        458.8,
+        88.95
+      ],
+      "areaWeight": 5320
+    },
+    {
+      "name": "Illes Balears",
+      "level": "region",
+      "position": [
+        970.16,
+        435.26
+      ],
+      "areaWeight": 5102
+    },
+    {
+      "name": "Illes Balears",
+      "level": "province",
+      "position": [
+        970.16,
+        435.26
+      ],
+      "areaWeight": 5102
+    },
+    {
+      "name": "La Rioja",
+      "level": "region",
+      "position": [
+        569.81,
+        177.33
+      ],
+      "areaWeight": 5037
+    },
+    {
+      "name": "La Rioja",
+      "level": "province",
+      "position": [
+        569.81,
+        177.33
+      ],
+      "areaWeight": 5037
+    },
+    {
+      "name": "Pontevedra",
+      "level": "province",
+      "position": [
+        133.64,
+        162.05
+      ],
+      "areaWeight": 4486
+    },
+    {
+      "name": "Las Palmas",
+      "level": "province",
+      "position": [
+        257.07,
+        897.46
+      ],
+      "areaWeight": 4075
+    },
+    {
+      "name": "Santa Cruz de Tenerife",
+      "level": "province",
+      "position": [
+        107.12,
+        901.03
+      ],
+      "areaWeight": 3380
+    },
+    {
+      "name": "Araba/Álava",
+      "level": "province",
+      "position": [
+        555.02,
+        123.47
+      ],
+      "areaWeight": 3033
+    },
+    {
+      "name": "Bizkaia",
+      "level": "province",
+      "position": [
+        545.22,
+        85.07
+      ],
+      "areaWeight": 2212
+    },
+    {
+      "name": "Gipuzkoa",
+      "level": "province",
+      "position": [
+        593.42,
+        94.01
+      ],
+      "areaWeight": 1979
+    },
+    {
+      "name": "Ceuta",
+      "level": "region",
+      "position": [
+        362.44,
+        788.52
+      ],
+      "areaWeight": 20
+    },
+    {
+      "name": "Ceuta",
+      "level": "province",
+      "position": [
+        362.44,
+        788.52
+      ],
+      "areaWeight": 20
+    },
+    {
+      "name": "Melilla",
+      "level": "region",
+      "position": [
+        537.98,
+        846.22
+      ],
+      "areaWeight": 14
+    },
+    {
+      "name": "Melilla",
+      "level": "province",
+      "position": [
+        537.98,
+        846.22
+      ],
+      "areaWeight": 14
+    }
+  ],
+  "files": {
+    "territories": "territories.json",
+    "geometry": "geometry.bin",
+    "terrain": "terrain.png"
+  },
+  "geometryLayout": {
+    "fillVerticesByteOffset": 0,
+    "fillVertexCount": 592836,
+    "fillIndicesByteOffset": 7114032,
+    "fillIndexCount": 1725927,
+    "municipalBordersByteOffset": 14017740,
+    "municipalBorderVertexCount": 515362,
+    "provincialBordersByteOffset": 18140636,
+    "provincialBorderVertexCount": 29246,
+    "regionalBordersByteOffset": 18374604,
+    "regionalBorderVertexCount": 68694,
+    "borderSidesByteOffset": 23802672,
+    "riversByteOffset": 18924156,
+    "riverVertexCount": 3966,
+    "ringVerticesByteOffset": 18955884,
+    "ringVertexCount": 592836,
+    "ringOffsetsByteOffset": 23698572,
+    "ringCount": 9012,
+    "polygonRingOffsetsByteOffset": 23734624,
+    "polygonCount": 8879,
+    "territoryPolygonOffsetsByteOffset": 23770144
+  }
+}
